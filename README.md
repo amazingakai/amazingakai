@@ -1,34 +1,24 @@
-# Hey, I'm Azhar
+# Azhar Momin
 
-Computer science student interested in low level programming, distributed
-systems, and observability tooling. I write mostly C++, Rust, Go, and Python.
+CS student and OpenTelemetry maintainer. I work on Go compile-time instrumentation, fuzzing, and low-level systems.
 
-📝 Recent posts:
+[Website](https://azharmomin.dev) · [Email](mailto:azhar-momin@outlook.com) · [KDE Invent](https://invent.kde.org/amazingakai) · [Mastodon](https://mastodon.social/@azharmomin) · [LinkedIn](https://www.linkedin.com/in/azhar-momin/)
 
-- [`My LFX Mentorship at OpenTelemetry Has Come to an End`](https://amazingakai.github.io/posts/my-lfx-mentorship-at-opentelemetry-has-come-to-an-end/)
-- [`Building Import-Driven Instrumentation for otelc`](https://amazingakai.github.io/posts/building-import-driven-instrumentation-for-otelc/)
-- [`My Path to LFX Mentorship, and Some Advice for Future Mentees`](https://amazingakai.github.io/posts/my-lfx-mentorship-so-far-and-what-id-tell-future-mentees/)
+### About
 
-## What I'm working on
+I spend most of my time on Go compile-time tooling, observability, and fuzzing open-source libraries on Linux. Most of my code is in Go, C++, Rust, and Python, with some JS/TS when needed.
 
-Currently working on
-[OpenTelemetry Go Compile Instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation).
+- [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation) (maintainer): Compile-time Go instrumentation via `-toolexec`. I implemented import-based instrumentation selection, split the toolchain and instrumentation repositories, and handle reviews and maintenance.
+- [KDE](https://invent.kde.org/amazingakai) (contributor): Integrated KFileMetaData, KMime, and thumbnailer libraries into OSS-Fuzz, and contributed to KArchive and NeoChat.
 
-I also contribute to KDE apps and libraries in my free time.
+I daily drive KDE Plasma on Fedora with Zed as my editor and Konsole as my terminal. Outside of code, I'm learning Japanese, playing metroidvanias, and losing at chess.
 
-## Tech
+### Writing
 
-|               |                          |
-| ------------- | ------------------------ |
-| **Languages** | C++, Rust, Go, C, Python |
-| **OS / DE**   | Fedora, KDE Plasma       |
-| **Editor**    | Zed, Neovim, Kate        |
-| **Terminal**  | Konsole                  |
+<!-- FEATURED_POSTS:START -->
+- `2026-09-06` · [My LFX Mentorship at OpenTelemetry Has Come to an End](https://azharmomin.dev/posts/my-lfx-mentorship-at-opentelemetry-has-come-to-an-end/)
+- `2026-08-12` · [Building Import-Driven Instrumentation for otelc](https://azharmomin.dev/posts/building-import-driven-instrumentation-for-otelc/)
+- `2026-07-24` · [My Path to LFX Mentorship, and Some Advice for Future Mentees](https://azharmomin.dev/posts/my-lfx-mentorship-so-far-and-what-id-tell-future-mentees/)
+<!-- FEATURED_POSTS:END -->
 
-## Elsewhere
-
-<img src="icons/site.png" width="16" height="16"> [Site](https://amazingakai.github.io) <br>
-<img src="icons/outlook.png" width="16" height="16"> [Email](mailto:azhar-momin@outlook.com) <br>
-<img src="icons/kde.png" width="16" height="16"> [KDE Gitlab](https://invent.kde.org/amazingakai) <br>
-<img src="icons/linkedin.png" width="16" height="16"> [LinkedIn](https://www.linkedin.com/in/azhar-momin) <br>
-<img src="icons/mastodon.png" width="16" height="16"> [Mastodon](https://mastodon.social/@azharmomin) <br>
+All posts at [azharmomin.dev/posts](https://azharmomin.dev/posts) · [RSS](https://azharmomin.dev/rss.xml)
