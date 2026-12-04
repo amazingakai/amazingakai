@@ -77,7 +77,7 @@ def main():
         raise RuntimeError("No featured posts found on homepage.")
 
     lines = [
-        f"- [{p['title']}]({p['url']}) (`{p['date']}`)"
+        f"- `{p['date']}` · [{p['title']}]({p['url']})"
         if p["date"]
         else f"- [{p['title']}]({p['url']})"
         for p in posts
