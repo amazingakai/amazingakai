@@ -1,0 +1,51 @@
+# SPDX-FileCopyrightText: 2026 Azhar Momin
+# SPDX-License-Identifier: MIT
+
+name: Sync Featured Writing
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # Daily at 02:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-featured-writing
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    name: Update README Featured Writing
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Required to commit and push README.md updates
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
+      - name: Sync featured posts from azharmomin.dev
+        run: python .github/scripts/sync_featured_posts.py
+
+      - name: Commit and push if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet README.md; then
+            echo "No changes to README.md."
+            exit 0
+          fi
+          git add README.md
+          git commit -m "docs: sync featured writing"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" HEAD:master
