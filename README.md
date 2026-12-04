@@ -2,25 +2,16 @@
 
 CS student and OpenTelemetry maintainer. I work on Go compile-time instrumentation, fuzzing, and low-level systems.
 
-[azharmomin.dev](https://azharmomin.dev) · [Email](mailto:azhar-momin@outlook.com) · [KDE Invent](https://invent.kde.org/amazingakai) · [Mastodon](https://mastodon.social/@azharmomin) · [LinkedIn](https://www.linkedin.com/in/azhar-momin/)
-
-<br clear="right">
+[Website](https://azharmomin.dev) · [Email](mailto:azhar-momin@outlook.com) · [KDE Invent](https://invent.kde.org/amazingakai) · [Mastodon](https://mastodon.social/@azharmomin) · [LinkedIn](https://www.linkedin.com/in/azhar-momin/)
 
 ### About
 
-I'm a CS student and a maintainer at OpenTelemetry. I spend most of my time on Go compile-time tooling, observability, and fuzzing open-source libraries on Linux. Most of my code is in Go, C++, Rust, and Python, with some JS/TS when needed.
+I spend most of my time on Go compile-time tooling, observability, and fuzzing open-source libraries on Linux. Most of my code is in Go, C++, Rust, and Python, with some JS/TS when needed.
+
+- [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation) (maintainer): Compile-time Go instrumentation via `-toolexec`. I implemented import-based instrumentation selection, split the toolchain and instrumentation repositories, and handle reviews and maintenance.
+- [KDE](https://invent.kde.org/amazingakai) (contributor): Integrated KFileMetaData, KMime, and thumbnailer libraries into OSS-Fuzz, and contributed to KArchive and NeoChat.
 
 I daily drive KDE Plasma on Fedora with Zed as my editor and Konsole as my terminal. Outside of code, I'm learning Japanese, playing metroidvanias, and losing at chess.
-
-### Open Source
-
-**OpenTelemetry** `Maintainer`  
-Compile-time Go instrumentation via `-toolexec`. I implemented import-based instrumentation selection, split the toolchain and instrumentation repositories, and handle reviews and maintenance.  
-[opentelemetry-go-compile-instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation)
-
-**KDE** `Contributor`  
-Integrated KFileMetaData, KMime, and thumbnailer libraries into OSS-Fuzz, and contributed to KArchive and NeoChat.  
-[invent.kde.org/amazingakai](https://invent.kde.org/amazingakai)
 
 ### Writing
 
